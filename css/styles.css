@@ -605,3 +605,386 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .story-timeline .yr { font-size: 1.45rem; }
   .story-timeline p, .story-why p { font-size: 1.02rem; }
 }
+
+/* ---------- Cordial Curiosity branding (scoped to street-epistemology.html) ---------- */
+body.page-se {
+  --bg: #080d14;
+  --bg-alt: #0c1420;
+  --surface: #111c2c;
+  --surface-2: #16253a;
+  --line: rgba(140, 196, 255, 0.14);
+  --line-strong: rgba(140, 196, 255, 0.28);
+  --text: #edf4fc;
+  --text-dim: #9db3ce;
+  --text-faint: #6f86a4;
+  --accent: #1e90ff;
+  --accent-bright: #5cb5ff;
+  --accent-ink: #04111f;
+  --cc-gold: #ffd43b;
+  --cc-gold-soft: rgba(255, 212, 59, 0.13);
+  --cc-blue-soft: rgba(30, 144, 255, 0.14);
+  --font-brand: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+body.page-se .site-header.scrolled,
+body.page-se .site-header.menu-open {
+  background: rgba(8, 13, 20, .88);
+}
+@media (max-width: 800px) {
+  body.page-se .site-header nav { background: rgba(8, 13, 20, .97); }
+}
+body.page-se .site-footer { background: #060a10; }
+body.page-se h1,
+body.page-se h2,
+body.page-se h3 {
+  font-family: var(--font-brand);
+  font-weight: 700;
+  letter-spacing: -0.024em;
+}
+body.page-se .eyebrow { color: var(--accent-bright); letter-spacing: .2em; }
+body.page-se .eyebrow-gold { color: var(--cc-gold); }
+body.page-se .role {
+  color: var(--accent-bright);
+  background: var(--cc-blue-soft);
+  border-color: rgba(30, 144, 255, .42);
+}
+body.page-se .role-sse {
+  color: var(--cc-gold);
+  background: var(--cc-gold-soft);
+  border-color: rgba(255, 212, 59, .42);
+}
+body.page-se .tag {
+  color: var(--accent-bright);
+  border-color: rgba(30, 144, 255, .45);
+}
+body.page-se .kind { background: rgba(8, 13, 20, .86); }
+body.page-se .kind-audio { border-color: rgba(30, 144, 255, .55); }
+body.page-se .play {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 0 0 10px rgba(30, 144, 255, .24);
+}
+body.page-se .halo:hover,
+body.page-se .iv-feature:hover,
+body.page-se .iv-link-card:hover {
+  border-color: rgba(30, 144, 255, .58);
+}
+body.page-se .halo-media::after {
+  background: linear-gradient(180deg, transparent 55%, rgba(17, 28, 44, .92));
+}
+body.page-se .story-timeline::before {
+  background: linear-gradient(var(--accent), rgba(30, 144, 255, .12));
+}
+body.page-se .story-timeline .yr {
+  font-family: var(--font-display);
+  color: var(--accent-bright);
+}
+body.page-se .story-why {
+  border-left-width: 3px;
+  background: linear-gradient(160deg, var(--surface-2), var(--surface));
+}
+body.page-se .pullquote::before { color: var(--cc-gold); opacity: .72; }
+body.page-se .pullquote p { font-family: var(--font-display); }
+body.page-se .socials a:hover {
+  border-color: var(--accent);
+  background: var(--cc-blue-soft);
+}
+body.page-se .btn-primary { color: #fff; }
+body.page-se .btn-primary:hover { background: var(--accent-bright); color: var(--accent-ink); }
+body.page-se .inline-link { text-decoration-color: rgba(92, 181, 255, .45); }
+
+/* Cordial Curiosity hero */
+.se-hero {
+  position: relative;
+  padding-top: calc(var(--nav-h) + clamp(2.8rem, 6vw, 4.8rem));
+  padding-bottom: clamp(2.8rem, 5vw, 4.2rem);
+  background:
+    radial-gradient(62% 85% at 14% 0%, rgba(30, 144, 255, .22), transparent 64%),
+    radial-gradient(46% 65% at 88% 12%, rgba(255, 212, 59, .09), transparent 62%),
+    var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+.se-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.28fr) minmax(280px, .82fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+.se-brand-lockup {
+  margin: 0 0 1.4rem;
+}
+.se-brand-lockup img {
+  width: min(100%, 360px);
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 12px 28px rgba(0, 0, 0, .45));
+}
+.se-hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--cc-gold);
+  background: var(--cc-gold-soft);
+  border: 1px solid rgba(255, 212, 59, .34);
+  border-radius: 999px;
+  padding: .35rem .85rem;
+  margin-bottom: 1.1rem;
+}
+.se-hero-pill::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--cc-gold);
+  box-shadow: 0 0 0 3px rgba(255, 212, 59, .22);
+}
+.se-hero h1 {
+  font-size: clamp(2.4rem, 5.4vw, 3.9rem);
+  line-height: 1.04;
+  margin: 0 0 .9rem;
+  color: #fff;
+}
+.se-hero .section-kicker {
+  font-size: clamp(1.05rem, 1.5vw, 1.18rem);
+  max-width: 40rem;
+  color: var(--text);
+}
+.se-hero .def-credit {
+  color: var(--text-dim);
+  opacity: .85;
+}
+.se-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.8rem;
+}
+.se-hero-card {
+  position: relative;
+  padding: clamp(1.4rem, 3vw, 2rem);
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(30, 144, 255, .16), transparent 60%),
+    linear-gradient(165deg, var(--surface-2), var(--surface));
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .38);
+}
+.se-hero-card-top {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.1rem;
+}
+.se-mark {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  border: 1px solid rgba(92, 181, 255, .45);
+  box-shadow: 0 8px 20px rgba(30, 144, 255, .25);
+  flex: none;
+}
+.se-hero-card-title {
+  margin: 0;
+  font-family: var(--font-brand);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.2;
+}
+.se-hero-card-sub {
+  margin: .2rem 0 0;
+  font-size: .85rem;
+  color: var(--accent-bright);
+}
+.se-hero-card > p {
+  font-size: .95rem;
+  color: var(--text-dim);
+  margin: 0 0 1.2rem;
+}
+.se-jump-label {
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  margin: 0 0 .65rem;
+}
+.se-jump-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+}
+.se-jump-list a {
+  display: inline-flex;
+  align-items: center;
+  padding: .42rem .85rem;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: rgba(8, 13, 20, .48);
+  color: var(--text);
+  font-size: .8rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color .2s, background .2s, color .2s, transform .25s var(--ease);
+}
+.se-jump-list a:hover {
+  border-color: var(--accent);
+  background: var(--cc-blue-soft);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+/* Section actions & expert / epistemic layouts */
+.se-section-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem;
+  margin-top: clamp(1.8rem, 4vw, 2.6rem);
+}
+.se-expert-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  align-items: center;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+.se-expert-lead .iv-feature-body p:not(.eyebrow):not(.iv-show) {
+  color: var(--text-dim);
+}
+.se-substack-block {
+  margin-top: clamp(2.4rem, 5vw, 3.6rem);
+  margin-bottom: 0;
+  border-radius: 8px;
+}
+
+/* Testimonials */
+.se-test-groups {
+  display: grid;
+  gap: clamp(2.5rem, 5vw, 3.8rem);
+}
+.se-test-group-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .5rem 1.5rem;
+  margin-bottom: 1.4rem;
+  padding-bottom: .75rem;
+  border-bottom: 1px solid var(--line);
+}
+.se-test-group-head h3 {
+  font-size: clamp(1.25rem, 2.4vw, 1.6rem);
+  margin: 0;
+  color: #fff;
+}
+.se-test-group-head span {
+  font-size: .85rem;
+  color: var(--text-dim);
+}
+.se-test-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2.4vw, 1.8rem);
+}
+.se-quote-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: clamp(1.35rem, 2.8vw, 1.85rem);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: 8px;
+  background: linear-gradient(165deg, var(--surface-2), var(--surface));
+  transition: border-color .25s, transform .4s var(--ease);
+}
+.se-quote-card:hover {
+  border-color: rgba(30, 144, 255, .55);
+  transform: translateY(-3px);
+}
+.se-quote-card-sse {
+  border-top-color: var(--cc-gold);
+}
+.se-quote-card-sse:hover {
+  border-color: rgba(255, 212, 59, .55);
+}
+.se-quote-card blockquote {
+  margin: 0 0 1.25rem;
+  padding: 0;
+  flex: 1;
+}
+.se-quote-card blockquote p {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  line-height: 1.55;
+  color: #fff;
+  margin: 0;
+}
+.se-quote-card figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+  padding-top: .95rem;
+  border-top: 1px solid var(--line);
+  font-size: .84rem;
+  color: var(--text-dim);
+}
+.se-quote-author {
+  font-weight: 600;
+  color: var(--accent-bright);
+}
+.se-quote-card-sse .se-quote-author {
+  color: var(--cc-gold);
+}
+.se-quote-source {
+  color: var(--text-dim);
+  text-decoration: underline;
+  text-decoration-color: rgba(157, 179, 206, .35);
+  text-underline-offset: 3px;
+}
+.se-quote-source:hover {
+  color: #fff;
+  text-decoration-color: currentColor;
+}
+
+/* Cordial Curiosity closing band */
+.se-brand-footer {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.4rem;
+  padding: clamp(1.6rem, 3.5vw, 2.4rem);
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background:
+    radial-gradient(90% 100% at 100% 0%, rgba(30, 144, 255, .14), transparent 60%),
+    linear-gradient(160deg, var(--surface-2), var(--surface));
+}
+.se-brand-footer .watch {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+.se-brand-footer .sub-head {
+  margin-bottom: .75rem;
+  color: #fff;
+}
+
+@media (max-width: 960px) {
+  .se-hero-grid,
+  .se-expert-lead {
+    grid-template-columns: 1fr;
+  }
+  .se-test-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .se-test-grid {
+    grid-template-columns: 1fr;
+  }
+  .se-brand-footer {
+    flex-direction: column;
+  }
+}
